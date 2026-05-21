@@ -1,0 +1,7 @@
+/* This targets the #root div that Vite wraps your whole app in.
+   By default Vite gives it a max-width which causes those side borders.
+   We're removing that so it stretches to full width. */
+#root {
+  width: 100%;
+  max-width: 100%;
+}

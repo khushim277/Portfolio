@@ -1,0 +1,176 @@
+/* ── GLOBAL RESET & BASE ── */
+/* This removes the default browser spacing/styling that varies
+   between Chrome, Firefox etc. so we start from a clean slate */
+/* Targets EVERY single element on the page using the * (star) selector */
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+/* Styles the <body> tag — everything visible on the page lives inside body */
+
+body {
+  background: 
+  radial-gradient(ellipse at 20% 50%, rgba(49, 84, 180, 0.6) 0%, transparent 60%),
+  radial-gradient(ellipse at 80% 50%, rgba(120, 40, 160, 0.5) 0%, transparent 60%),
+  #050508;
+  color:aliceblue;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font: 18px;
+  line-height:1.7;
+}
+
+/* ── NAVIGATION ── */
+nav {
+  display:flex;
+  justify-content:space-between;
+
+  align-items:center;
+  padding:24px 60px;
+  position: sticky;
+  top:0;
+  border-bottom:1px solid #222;
+  background-color:black;
+  z-index: 100; 
+}
+
+nav span {
+  font-weight:600;
+  font-size:16px;
+  letter-spacing:0.05em;
+}
+
+nav div {
+  display: flex;
+  gap: 36px;
+}
+
+nav a {
+  color:darkgray;
+  text-decoration:none;
+  font-size:15px;
+  transition: color 0.5s;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+
+/* ── SECTIONS ── */
+
+/* Applies to ALL <section> elements on the page */
+section {
+  max-width:760px;
+  margin:0 auto;
+  padding: 100px 24px
+}
+
+/* ── HERO ── */
+
+/* Targets only the section with id="hero" */
+#hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+#hero h1 {
+  font-size: 60px;
+  font-weight:bold;
+  line-height:1.15;
+  margin-bottom:24px;
+  color:#ffffff;
+}
+
+#hero p {
+  font-size:20px;
+  color:#888;
+  max-width: 540px;
+}
+
+.highlight{
+  color: #ffffff;
+}
+
+h2 {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+
+  text-transform: uppercase;
+  color:dimgray;
+  margin-bottom: 40px;
+}
+
+h3 {
+  font-size: 20px;
+  font-weight:600;
+  color:#fff;
+  margin-bottom:10px;
+}
+
+#about p {
+  font-size: 20px;
+  color:azure;
+  max-width: 620px;
+}
+
+#skills ul {
+  list-style:none;
+  display: flex;                /* lines the skill tags up side by side */
+  flex-wrap: wrap;              /* if skills don't all fit on one line, they wrap to a new line
+                                   instead of overflowing off the screen */
+  gap: 12px; 
+}
+
+#skills li {
+  background-color:#111;     
+  border:1px solid #2a2a2a;
+  padding: 8px 18px;            /* 8px top/bottom, 18px left/right — gives the pill its shape */
+  border-radius: 999px;
+  font-size:15px;
+}
+
+.card {
+  border: 1px solid #1e1e1e;
+  border-radius:12px;
+  padding: 32px; 
+  background: #111;   
+  transition: border-color 0.2s;  
+}
+
+.card:hover {
+  border-color: #fff;           /* the border gets noticeably lighter — gives feedback that the
+                                   card is interactive/hoverable */
+}
+
+.card p {
+  color: #777;                  /* dark grey — clearly secondary to the white h3 title above it */
+  font-size: 16px;              /* slightly smaller than body text — supporting info, not headline */
+}
+
+#contact p {
+  color: azure;                  /* muted grey — a soft intro line, not the main action */
+  margin-bottom: 20px;          /* space below the paragraph before the email link */
+}
+
+/* The email link inside the contact section */
+#contact a {
+  color: #fff;                  /* white — stands out clearly as the main call to action */
+  text-decoration: none;        /* removes the default underline */
+  border-bottom: 1px solid #444; /* adds a CUSTOM underline using a border instead —
+                                    gives us control over colour and spacing, unlike text-decoration */
+  padding-bottom: 2px;          /* tiny gap between the text and the custom underline */
+  transition: border-color 0.2s; /* smooth colour change on hover */
+}
+
+/* The email link when hovered */
+#contact a:hover {
+  border-color: #fff;           /* the underline turns white on hover —
+                                   matches the text colour for a clean, unified look */
+}
